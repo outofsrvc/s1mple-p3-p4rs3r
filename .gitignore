@@ -1,0 +1,9 @@
+# generated binaries
+*.exe
+
+# object files
+*.o
+*.obj
+
+# compiler artifacts
+*.pdb
